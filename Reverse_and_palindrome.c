@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include<math.h>
 
 void rev()
 {
@@ -39,11 +40,39 @@ void palindrome()
     }
 }
 
+void armstrong()
+{
+    int num, arm = 0, rem;
+    
+    printf("Enter number for armstrong : ");
+    scanf("%d",&num);
+    int org = num, temp = num, c = 0;
+    while (temp > 0)
+    {
+        c = c+1;
+        temp = temp/10;
+    }
+    while (num > 0)
+     {
+         rem = num%10;
+         arm = arm + pow(rem, c);
+         num = num/10;
+         }
+         if (org == arm)
+         {
+             printf("Number is armstrong\n");
+         }
+         else
+         {
+             printf("Number is not armstrong\n");
+         }
+} 
 void main()
 {
     int user;
     printf("Enter 1 for reverse a number\n");
     printf("Enter 2 for palindrome a number\n");
+    printf("Enter 3 for armstrong number\n");
     scanf("%d",&user);
     if (user == 1)
     {
@@ -52,6 +81,10 @@ void main()
     if (user == 2)
     {
         palindrome();
+    }
+    if (user == 3)
+    {
+        armstrong();
     }
     
 }

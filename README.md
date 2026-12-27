@@ -15,7 +15,7 @@ This repository contains programs I have created while learning and practicing C
 | 5 | [Patterns](patterns.c) | Prints different patterns using loops. |
 | 6 | [Random Guess](random_guess.c) | A number guessing game. |
 | 7 | [Multiplication Table](table.c) | Generates the multiplication table of a user-entered number. |
-
+| 8 | [ATM Machine](ATM_Machine.c) | A menu-driven ATM simulation that allows users to check balance, deposit money and withdraw money. |
 ## 🧠 Concepts Practiced
 
 - Variables and Data Types

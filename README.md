@@ -16,6 +16,7 @@ This repository contains programs I have created while learning and practicing C
 | 6 | [Random Guess](random_guess.c) | A number guessing game. |
 | 7 | [Multiplication Table](table.c) | Generates the multiplication table of a user-entered number. |
 | 8 | [ATM Machine](ATM_Machine.c) | A menu-driven ATM simulation that allows users to check balance, deposit money and withdraw money. |
+| 9 | [2D Matrix Transpose](2D_array_transpose.c) | Calculates the transpose of a 2D matrix by interchanging its rows and columns. |
 ## 🧠 Concepts Practiced
 
 - Variables and Data Types
